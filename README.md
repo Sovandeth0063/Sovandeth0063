@@ -22,8 +22,10 @@ Some projects I've worked on:
 I'm currently in my final year of Data Science and Engineering and enjoy learning through hands-on projects and real-world challenges.
 
 ### 🌱 Beyond Coding
-- Competed in **University Venture Capital (UVC) 2026 program** by Khmer Enterprise.
-- Competed in **AI in Motion** by first wave.
+- Compete in **Venture Spark 2027** support by RIC.
+- Won the **University Venture Capital (UVC) 2026 program** by Khmer Enterprise.
+- Top 10 finalist in **Asean Data Explorer**
+- Top 30 finalist in **AI in Motion** by first wave.
 
 ### 📫 Get in Touch
 [hoursovandeth@gmail.com](mailto:hoursovandeth@gmail.com)
